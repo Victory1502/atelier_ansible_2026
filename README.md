@@ -1,0 +1,1 @@
+# atelier_ansible_2026
